@@ -25,3 +25,31 @@ build-backend = "uv_build"
 ```
 
 Once these lines are deleted, `uv` stops trying to package your project and you can freely run `uv add <package-name>` (like `uv add psycopg-binary`) without any issues!
+
+
+---
+
+## Lesson: Custom User Model Reverse Accessor Clash (fields.E304)
+
+### The Issue
+When you create a custom user model (inheriting from `AbstractBaseUser` and `PermissionsMixin`) and try to run `makemigrations`, you might see a massive wall of errors like this:
+```text
+auth.User.groups: (fields.E304) Reverse accessor 'Group.user_set' for 'auth.User.groups' clashes with reverse accessor for 'users.User.groups'.
+...
+```
+
+### Why it Happens
+Django's built-in `auth.User` model has a relationship to the `Group` and `Permission` models. Because you created a *new* user model (`users.User`) that also inherits from `PermissionsMixin`, it *also* tries to create a relationship to `Group` and `Permission` using the exact same reverse accessor names (`user_set`). 
+
+Because you forgot to tell Django that *your* user model is the new boss, Django thinks both models are active at the same time and they clash!
+
+### The Solution
+You simply need to tell Django to swap out the default `auth.User` for your new `users.User`.
+
+Go to your **`base.py`** settings file and add this line anywhere (usually at the bottom):
+```python
+AUTH_USER_MODEL = 'users.User'
+```
+*(Note: It is `'app_label.ModelName'`, which is why it is `'users.User'` and not `'apps.users.User'`)*
+
+Once you add that line, Django shuts off the default `auth.User`, the clash disappears, and `python manage.py makemigrations` will run successfully!

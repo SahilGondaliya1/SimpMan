@@ -1,0 +1,25 @@
+[2026-08-23 22:08:04,943] INFO [django.utils.autoreload:686] Watching for file changes with StatReloader
+[2026-08-25 20:04:26,813] INFO [django.utils.autoreload:269] C:\Users\asd\Project-Portfolio\Trello-app\backend\src\core\settings\base.py changed, reloading.
+[2026-08-25 20:04:29,936] INFO [django.utils.autoreload:686] Watching for file changes with StatReloader
+[2026-08-25 20:05:09,617] INFO [django.utils.autoreload:269] C:\Users\asd\Project-Portfolio\Trello-app\backend\src\core\urls.py changed, reloading.
+[2026-08-25 20:05:11,826] INFO [django.utils.autoreload:686] Watching for file changes with StatReloader
+[2026-08-25 20:16:10,606] INFO [django.server:283] "GET /api/v1/users/ HTTP/1.1" 200 8779
+[2026-08-25 20:16:10,937] INFO [django.server:283] "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+[2026-08-25 20:16:10,939] INFO [django.server:283] "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+[2026-08-25 20:16:10,947] INFO [django.server:283] "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+[2026-08-25 20:16:10,951] INFO [django.server:283] "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+[2026-08-25 20:16:10,964] INFO [django.server:283] "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+[2026-08-25 20:16:10,971] INFO [django.server:283] "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+[2026-08-25 20:16:10,992] INFO [django.server:283] "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+[2026-08-25 20:16:10,997] INFO [django.server:283] "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+[2026-08-25 20:16:11,003] INFO [django.server:283] "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+[2026-08-25 20:16:11,013] INFO [django.server:283] "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+[2026-08-25 20:16:11,120] INFO [django.server:283] "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+[2026-08-25 20:16:11,132] INFO [django.server:283] "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+[2026-08-25 20:16:11,398] WARNING [django.request:283] Not Found: /favicon.ico
+[2026-08-25 20:16:11,399] WARNING [django.server:283] "GET /favicon.ico HTTP/1.1" 404 2453
+[2026-08-25 20:17:17,608] INFO [django.server:283] "GET /api/v1/users/ HTTP/1.1" 200 8779
+[2026-08-28 08:54:52,367] WARNING [django.request:283] Not Found: /
+[2026-08-28 08:54:52,374] WARNING [django.server:283] "GET / HTTP/1.1" 404 2402
+[2026-08-28 08:54:52,951] WARNING [django.request:283] Not Found: /favicon.ico
+[2026-08-28 08:54:53,003] WARNING [django.server:283] "GET /favicon.ico HTTP/1.1" 404 2453
